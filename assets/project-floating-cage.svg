@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Smart Floating Cage illustration</title><desc id="desc">Technical illustration of an IoT floating cage with water monitoring telemetry.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151c2b"/><stop offset="1" stop-color="#080b13"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#1d4a60" stop-opacity=".55"/><stop offset="1" stop-color="#0a1824" stop-opacity=".1"/></linearGradient>
+ <linearGradient id="electric" x2="1" y2="1"><stop stop-color="#6ad5ff"/><stop offset="1" stop-color="#1258b5"/></linearGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8c9aad" stroke-opacity=".10"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1000" height="620" fill="url(#bg)"/><rect width="1000" height="620" fill="url(#grid)"/>
+<circle cx="465" cy="338" r="210" fill="#328dff" opacity=".12" filter="url(#glow)"/>
+<path d="M0 360Q150 330 290 365T570 356T1000 350V620H0Z" fill="url(#water)"/>
+<g fill="none" stroke="#5da5bd" stroke-opacity=".38"><path d="M0 390Q130 360 250 390T500 390T750 390T1000 390"/><path d="M0 440Q130 410 250 440T500 440T750 440T1000 440"/><path d="M0 500Q130 470 250 500T500 500T750 500T1000 500"/></g>
+<g transform="translate(130 105)">
+ <path d="M100 180L435 115L700 205L365 278Z" fill="#192737" stroke="#8ab6c4" stroke-width="5"/>
+ <path d="M100 180V370L365 466V278M365 278V466M700 205V390L365 466M435 115V302" fill="none" stroke="#6b9ba9" stroke-width="4"/>
+ <path d="M100 180L365 278L700 205M100 228L365 325L700 252M100 276L365 374L700 300M100 324L365 421L700 348" fill="none" stroke="#477b8b" stroke-width="2" opacity=".75"/>
+ <path d="M185 163L185 402M270 147L270 432M455 132L455 430M545 155L545 420M630 183L630 410" stroke="#477b8b" stroke-width="2" opacity=".55"/>
+ <g fill="url(#electric)" stroke="#c1efff" stroke-width="2"><circle cx="100" cy="180" r="16"/><circle cx="435" cy="115" r="16"/><circle cx="700" cy="205" r="16"/><circle cx="365" cy="278" r="14"/></g>
+ <path d="M435 115V38" stroke="#328dff" stroke-width="3"/><rect x="400" y="2" width="70" height="38" rx="8" fill="#328dff"/><circle cx="435" cy="21" r="7" fill="#fff"/>
+</g>
+<g transform="translate(720 72)">
+ <rect width="225" height="170" rx="14" fill="#0d1320" stroke="#344355"/>
+ <text x="22" y="34" fill="#aab5c4" font-size="13" font-family="Arial" letter-spacing="2">LIVE WATER DATA</text>
+ <text x="22" y="92" fill="#f5f5f5" font-size="42" font-family="Arial" font-weight="700">7.2</text>
+ <text x="88" y="91" fill="#9ca9b7" font-size="13" font-family="Arial">pH LEVEL</text>
+ <path d="M22 126H203" stroke="#2a3544"/>
+ <path d="M22 146L54 136L83 143L112 119L141 126L172 105L203 112" fill="none" stroke="#328dff" stroke-width="3"/>
+ <circle cx="172" cy="105" r="5" fill="#328dff"/>
+</g>
+<g fill="#328dff"><circle cx="827" cy="330" r="4"/><circle cx="863" cy="352" r="3"/><circle cx="790" cy="390" r="3"/></g>
+<text x="48" y="560" fill="#7d8a9c" font-family="Arial" font-size="13" letter-spacing="3">ROS 2 / ESP32 / TELEMETRY</text>
+<text x="948" y="560" fill="#328dff" font-family="Arial" font-size="16" text-anchor="end">01</text>
+</svg>

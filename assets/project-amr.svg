@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Autonomous Mobile Robot illustration</title><desc id="desc">Industrial mobile robot with lidar navigation and mapped warehouse lanes.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#18202d"/><stop offset="1" stop-color="#080b13"/></linearGradient>
+ <linearGradient id="body" x2="0" y2="1"><stop stop-color="#566273"/><stop offset="1" stop-color="#171e2a"/></linearGradient>
+ <linearGradient id="electric" x2="1" y2="1"><stop stop-color="#6ad5ff"/><stop offset="1" stop-color="#1258b5"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#8c9aad" stroke-opacity=".10"/></pattern>
+</defs>
+<rect width="1000" height="620" fill="url(#bg)"/><rect width="1000" height="620" fill="url(#grid)"/>
+<path d="M0 470L500 320L1000 470V620H0Z" fill="#101824"/>
+<g stroke="#415164" stroke-width="2" opacity=".8"><path d="M0 470L500 320L1000 470"/><path d="M0 520L500 370L1000 520"/><path d="M0 570L500 420L1000 570"/><path d="M180 620L500 320L820 620"/><path d="M0 620L500 320L1000 620"/></g>
+<path d="M90 475C280 405 350 525 535 435S780 390 915 435" fill="none" stroke="#328dff" stroke-width="5" stroke-dasharray="12 12"/>
+<g transform="translate(240 155)">
+ <ellipse cx="265" cy="345" rx="240" ry="55" fill="#000" opacity=".35"/>
+ <path d="M82 180L260 115L445 180L270 252Z" fill="#2b3544" stroke="#a7b2c1" stroke-width="3"/>
+ <path d="M82 180V330L270 405V252M270 252V405L445 330V180" fill="url(#body)" stroke="#8795a7" stroke-width="3"/>
+ <path d="M120 194L270 252L407 196" fill="none" stroke="#d1d9e2" stroke-opacity=".4" stroke-width="2"/>
+ <path d="M270 252V405" stroke="#328dff" stroke-width="4"/>
+ <rect x="205" y="162" width="126" height="54" rx="8" fill="#0a101a" stroke="#328dff" stroke-width="3"/>
+ <rect x="223" y="177" width="90" height="22" rx="4" fill="#1c3342"/>
+ <circle cx="269" cy="188" r="6" fill="#328dff"/>
+ <g fill="#090c12" stroke="#687789" stroke-width="3"><ellipse cx="125" cy="345" rx="32" ry="23"/><ellipse cx="393" cy="345" rx="32" ry="23"/><ellipse cx="270" cy="390" rx="32" ry="18"/></g>
+ <path d="M270 115V56" stroke="#9eacbb" stroke-width="5"/><rect x="237" y="34" width="66" height="25" rx="8" fill="url(#electric)"/>
+ <path d="M270 34Q150 -35 78 50M270 34Q390 -35 462 50M270 34Q100 20 48 140M270 34Q440 20 492 140" fill="none" stroke="#328dff" stroke-width="2" opacity=".6"/>
+</g>
+<g transform="translate(740 70)">
+ <rect width="205" height="120" rx="12" fill="#0d1420" stroke="#3a4a5c"/>
+ <text x="18" y="28" fill="#9aa8b8" font-size="12" font-family="Arial" letter-spacing="2">NAVIGATION</text>
+ <path d="M20 88L62 60L96 73L132 42L181 58" fill="none" stroke="#328dff" stroke-width="3"/>
+ <circle cx="132" cy="42" r="6" fill="#fff" stroke="#328dff" stroke-width="3"/>
+ <text x="18" y="108" fill="#e4e8ed" font-size="11" font-family="Arial">3D LIDAR / ROS</text>
+</g>
+<text x="48" y="560" fill="#7d8a9c" font-family="Arial" font-size="13" letter-spacing="3">AMR / ROS / 3D LIDAR</text>
+<text x="948" y="560" fill="#328dff" font-family="Arial" font-size="16" text-anchor="end">02</text>
+</svg>

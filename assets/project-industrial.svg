@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Industrial Automation illustration</title><desc id="desc">Industrial PLC control cabinet with HMI, sensors, and connected automation components.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#19202c"/><stop offset="1" stop-color="#090c13"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#3b4655"/><stop offset="1" stop-color="#141b25"/></linearGradient>
+ <linearGradient id="electric" x2="1" y2="1"><stop stop-color="#6ad5ff"/><stop offset="1" stop-color="#1258b5"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#8c9aad" stroke-opacity=".10"/></pattern>
+</defs>
+<rect width="1000" height="620" fill="url(#bg)"/><rect width="1000" height="620" fill="url(#grid)"/>
+<g transform="translate(115 70)">
+ <rect x="0" y="0" width="570" height="470" rx="18" fill="#0c111a" stroke="#536173" stroke-width="4"/>
+ <rect x="24" y="24" width="522" height="422" rx="10" fill="url(#panel)" stroke="#768597" stroke-opacity=".4"/>
+ <rect x="60" y="58" width="230" height="145" rx="9" fill="#09111a" stroke="#8290a0" stroke-width="3"/>
+ <rect x="76" y="74" width="198" height="112" rx="4" fill="#152c3b"/>
+ <path d="M90 158L128 134L164 146L200 110L250 124" fill="none" stroke="#328dff" stroke-width="4"/>
+ <g fill="#328dff"><circle cx="128" cy="134" r="5"/><circle cx="200" cy="110" r="5"/></g>
+ <text x="60" y="225" fill="#c4ced9" font-family="Arial" font-size="13" letter-spacing="2">HMI INTERFACE</text>
+ <rect x="330" y="58" width="175" height="270" rx="8" fill="#101722" stroke="#8492a2" stroke-width="3"/>
+ <text x="352" y="86" fill="#aab7c6" font-family="Arial" font-size="12" letter-spacing="2">PLC MODULE</text>
+ <g fill="#27384a" stroke="#74879b" stroke-width="2">
+  <rect x="352" y="105" width="58" height="180" rx="4"/><rect x="420" y="105" width="65" height="180" rx="4"/>
+ </g>
+ <g fill="#328dff"><circle cx="381" cy="126" r="5"/><circle cx="449" cy="126" r="5"/></g>
+ <g stroke="#91a0af" stroke-width="2"><path d="M366 148H396M366 168H396M366 188H396M366 208H396M434 148H470M434 168H470M434 188H470M434 208H470"/></g>
+ <g fill="#101722" stroke="#77889b" stroke-width="2">
+  <rect x="60" y="270" width="90" height="110" rx="6"/><rect x="170" y="270" width="90" height="110" rx="6"/>
+ </g>
+ <g fill="#328dff"><circle cx="105" cy="294" r="7"/><circle cx="215" cy="294" r="7"/></g>
+ <g stroke="#7c8fa2" stroke-width="2"><path d="M78 324H132M78 344H132M188 324H242M188 344H242"/></g>
+ <path d="M290 350H330M290 365H330M290 380H330" stroke="#328dff" stroke-width="3"/>
+ <path d="M505 170C620 170 610 360 690 360" fill="none" stroke="#328dff" stroke-width="4" stroke-dasharray="9 8"/>
+</g>
+<g transform="translate(745 105)">
+ <rect width="195" height="190" rx="12" fill="#0d1420" stroke="#3c4a5a"/>
+ <text x="18" y="30" fill="#9aa8b8" font-size="12" font-family="Arial" letter-spacing="2">SYSTEM STATUS</text>
+ <g font-family="Arial" font-size="12" fill="#dce2e8"><text x="18" y="68">PLC</text><text x="18" y="108">HMI</text><text x="18" y="148">SENSORS</text></g>
+ <g fill="#328dff"><circle cx="162" cy="64" r="6"/><circle cx="162" cy="104" r="6"/><circle cx="162" cy="144" r="6"/></g>
+ <path d="M18 82H176M18 122H176M18 162H176" stroke="#344254"/>
+</g>
+<text x="48" y="560" fill="#7d8a9c" font-family="Arial" font-size="13" letter-spacing="3">PLC / HMI / SENSORS / CONTROL</text>
+<text x="948" y="560" fill="#328dff" font-family="Arial" font-size="16" text-anchor="end">04</text>
+</svg>

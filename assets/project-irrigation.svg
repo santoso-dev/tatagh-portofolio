@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Smart Irrigation System illustration</title><desc id="desc">Smart field irrigation with sensor nodes, automated watering, and IoT control.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17202b"/><stop offset="1" stop-color="#090d14"/></linearGradient>
+ <linearGradient id="field" x2="0" y2="1"><stop stop-color="#314c46"/><stop offset="1" stop-color="#101b1b"/></linearGradient>
+ <linearGradient id="electric" x2="1" y2="1"><stop stop-color="#6ad5ff"/><stop offset="1" stop-color="#1258b5"/></linearGradient>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8c9aad" stroke-opacity=".10"/></pattern>
+</defs>
+<rect width="1000" height="620" fill="url(#bg)"/><rect width="1000" height="620" fill="url(#grid)"/>
+<path d="M0 320L1000 250V620H0Z" fill="url(#field)"/>
+<g stroke="#5e8b6f" stroke-width="5" opacity=".7" fill="none">
+ <path d="M0 385Q200 330 410 390T1000 360"/><path d="M0 445Q200 390 410 450T1000 420"/><path d="M0 505Q200 450 410 510T1000 480"/>
+ <path d="M100 320L210 620M280 300L380 620M470 285L550 620M660 270L720 620M840 255L900 620"/>
+</g>
+<g stroke="#d3a56b" stroke-width="7" fill="none" opacity=".85"><path d="M90 350L900 295"/><path d="M150 385L930 330"/></g>
+<g fill="#328dff" stroke="#b9e7ff" stroke-width="3">
+ <circle cx="220" cy="340" r="12"/><circle cx="500" cy="322" r="12"/><circle cx="780" cy="304" r="12"/>
+</g>
+<g stroke="#328dff" stroke-width="3" fill="none">
+ <path d="M220 340V200M500 322V172M780 304V154"/>
+ <path d="M220 200Q150 140 100 200M220 200Q280 140 340 200"/>
+ <path d="M500 172Q430 112 380 172M500 172Q570 112 630 172"/>
+ <path d="M780 154Q710 94 660 154M780 154Q850 94 910 154"/>
+</g>
+<g fill="#8fc2d0"><path d="M100 215C78 244 82 260 100 260S122 244 100 215Z"/><path d="M340 215C318 244 322 260 340 260S362 244 340 215Z"/><path d="M380 187C358 216 362 232 380 232S402 216 380 187Z"/><path d="M630 187C608 216 612 232 630 232S652 216 630 187Z"/></g>
+<g transform="translate(710 55)">
+ <rect width="230" height="135" rx="12" fill="#0c1420" stroke="#3d4d5f"/>
+ <text x="18" y="28" fill="#9aa8b8" font-size="12" font-family="Arial" letter-spacing="2">FIELD CONTROL</text>
+ <text x="18" y="72" fill="#f5f5f5" font-size="28" font-family="Arial" font-weight="700">AUTO</text>
+ <rect x="148" y="48" width="58" height="28" rx="14" fill="#328dff"/><circle cx="190" cy="62" r="10" fill="#fff"/>
+ <path d="M18 100H210" stroke="#344254"/><text x="18" y="120" fill="#8fa0b3" font-size="10" font-family="Arial">SOIL MOISTURE / ESP32</text>
+</g>
+<text x="48" y="560" fill="#a2b4aa" font-family="Arial" font-size="13" letter-spacing="3">ESP32 / SENSORS / IoT</text>
+<text x="948" y="560" fill="#328dff" font-family="Arial" font-size="16" text-anchor="end">03</text>
+</svg>
